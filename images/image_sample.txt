@@ -1,0 +1,2 @@
+IP,Port,URL,Server,Title,Status_Code,Content_Type,Type
+"192.168.1.1",80,"http://192.168.1.1","nginx","Welcome to nginx!",200,"text/html",website
